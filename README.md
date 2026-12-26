@@ -39,3 +39,15 @@ Mit `node check-stl.mjs datei.stl` prüfen Sie jede Binär-STL in Sekunden lokal
 
 ## License
 MIT
+
+## Português do Brasil: Validar STLs Estanques (2-Manifold) antes do Fatiador ou CNC
+
+Conversores simples fecham a base do relevo com apenas 2 triângulos grandes, gerando centenas de **T-junctions (arestas abertas)**, buracos ou faces invertidas que disparam o aviso *Fix Model / Non-Manifold* no **Bambu Studio**, **UltiMaker Cura**, **PrusaSlicer**, **Estlcam** e **Vectric Aspire**.
+
+Execute `node check-stl.mjs seu-modelo.stl` para auditar localmente qualquer arquivo STL binário (`openEdges === 0`, `nonManifoldEdges === 0`, `orientationMismatches === 0` e `dimensionsMm`).
+
+### Ferramentas Gratuitas no Navegador com 0 Arestas Abertas (100% Local · 0 Upload)
+- **[Transformar Imagem em STL Grátis (PNG/JPG para STL 2-Manifold)](https://aidepthmap.com/pt-BR/depth-map-to-stl?utm_source=github.com)**
+- **[Litofania 3D Online Grátis (Base Z = 0, Prévia LED 2700K–6500K)](https://aidepthmap.com/pt-BR/lithophane-maker?utm_source=github.com)**
+- **[Verificador PNG 16-Bit Real (IHDR + IDAT) e Conversor Anti-Banding](https://aidepthmap.com/pt-BR/16-bit-depth-map-generator?utm_source=github.com)**
+- **[Transformar Imagem em 3D e Baixo-Relevo IA até 4K](https://aidepthmap.com/pt-BR/3d-relief-generator?utm_source=github.com)**
